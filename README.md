@@ -8,9 +8,7 @@ A lightweight Android library for displaying shimmer skeleton loading screens â€
 
 ## Preview
 
-| Loading (Skeleton) | Loaded (Content) |
-|---|---|
-| *(shimmer animation running)* | *(real content revealed)* |
+https://github.com/user-attachments/assets/16c05233-6c19-400a-bd69-e751a717b475
 
 ---
 
@@ -137,8 +135,3 @@ Mirror your content layout with `SkeletonView` elements of matching sizes:
 - **Pulse mode**: use `app:sl_animationStyle="pulse"` for a fade in/out effect instead of shimmer
 - **Custom colors**: match your app's background color for seamless blending
 
----
-
-## License
-
-MIT License â€” see [LICENSE](LICENSE)
