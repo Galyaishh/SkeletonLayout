@@ -1,0 +1,12 @@
+com.galyaish.skeleton
+attr sl_animationStyle
+attr sl_duration
+attr sl_shimmerColor
+attr sl_shimmerWidth
+attr sl_showOnStart
+attr sv_baseColor
+attr sv_cornerRadius
+id pulse
+id shimmer
+styleable SkeletonLayout sl_animationStyle sl_duration sl_shimmerColor sl_shimmerWidth sl_showOnStart
+styleable SkeletonView sv_baseColor sv_cornerRadius

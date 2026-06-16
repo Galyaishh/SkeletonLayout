@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "/home/gal.yaish/.gradle/daemon/8.6/com.example.skeletonapp-merged_res-31:/layout_activity_main.xml.flat",
+        "source": "/home/gal.yaish/.gradle/daemon/8.6/com.example.skeletonapp-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/home/gal.yaish/.gradle/daemon/8.6/com.example.skeletonapp-merged_res-31:/drawable-nodpi_article_hero.png.flat",
+        "source": "/home/gal.yaish/.gradle/daemon/8.6/com.example.skeletonapp-main-33:/drawable-nodpi/article_hero.png"
+    },
+    {
+        "merged": "/home/gal.yaish/.gradle/daemon/8.6/com.example.skeletonapp-merged_res-31:/layout_content_news_card.xml.flat",
+        "source": "/home/gal.yaish/.gradle/daemon/8.6/com.example.skeletonapp-main-33:/layout/content_news_card.xml"
+    },
+    {
+        "merged": "com.example.skeletonapp-merged_res-31:/layout_activity_main.xml.flat",
+        "source": "com.example.skeletonapp-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/home/gal.yaish/.gradle/daemon/8.6/com.example.skeletonapp-merged_res-31:/layout_skeleton_news_card.xml.flat",
+        "source": "/home/gal.yaish/.gradle/daemon/8.6/com.example.skeletonapp-main-33:/layout/skeleton_news_card.xml"
+    }
+]

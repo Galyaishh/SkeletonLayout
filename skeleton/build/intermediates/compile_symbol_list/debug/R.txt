@@ -1,0 +1,18 @@
+int attr sl_animationStyle 0x0
+int attr sl_duration 0x0
+int attr sl_shimmerColor 0x0
+int attr sl_shimmerWidth 0x0
+int attr sl_showOnStart 0x0
+int attr sv_baseColor 0x0
+int attr sv_cornerRadius 0x0
+int id pulse 0x0
+int id shimmer 0x0
+int[] styleable SkeletonLayout { 0x0, 0x0, 0x0, 0x0, 0x0 }
+int styleable SkeletonLayout_sl_animationStyle 0
+int styleable SkeletonLayout_sl_duration 1
+int styleable SkeletonLayout_sl_shimmerColor 2
+int styleable SkeletonLayout_sl_shimmerWidth 3
+int styleable SkeletonLayout_sl_showOnStart 4
+int[] styleable SkeletonView { 0x0, 0x0 }
+int styleable SkeletonView_sv_baseColor 0
+int styleable SkeletonView_sv_cornerRadius 1

@@ -1,0 +1,26 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color purple_200
+color purple_500
+color purple_700
+color teal_200
+color teal_700
+color white
+drawable article_hero
+id btnReload
+id btnStylePulse
+id btnStyleShimmer
+id btnToggle
+id rowBaseColors
+id rowShimmerColors
+id skeletonCard
+id sliderCornerRadius
+id sliderShimmerWidth
+id sliderSpeed
+id toggleAnimStyle
+layout activity_main
+layout content_news_card
+layout skeleton_news_card
+string app_name
+style Theme.SkeletonApp

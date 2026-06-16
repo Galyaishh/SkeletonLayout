@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="SkeletonLayout">
+        <attr format="boolean" name="sl_showOnStart"/>
+        <attr format="color" name="sl_shimmerColor"/>
+        <attr format="float" name="sl_shimmerWidth"/>
+        <attr format="integer" name="sl_duration"/>
+        <attr format="enum" name="sl_animationStyle">
+            <enum name="shimmer" value="0"/>
+            <enum name="pulse" value="1"/>
+        </attr>
+    </declare-styleable>
+    <declare-styleable name="SkeletonView">
+        <attr format="dimension" name="sv_cornerRadius"/>
+        <attr format="color" name="sv_baseColor"/>
+    </declare-styleable>
+</resources>

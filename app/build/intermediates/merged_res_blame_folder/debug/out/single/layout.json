@@ -1,0 +1,18 @@
+[
+    {
+        "merged": "/home/gal.yaish/.gradle/daemon/8.6/com.example.skeletonapp-mergeDebugResources-30:/layout/content_news_card.xml",
+        "source": "/home/gal.yaish/.gradle/daemon/8.6/com.example.skeletonapp-main-33:/layout/content_news_card.xml"
+    },
+    {
+        "merged": "/home/gal.yaish/.gradle/daemon/8.6/com.example.skeletonapp-mergeDebugResources-30:/layout/activity_main.xml",
+        "source": "/home/gal.yaish/.gradle/daemon/8.6/com.example.skeletonapp-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/home/gal.yaish/.gradle/daemon/8.6/com.example.skeletonapp-mergeDebugResources-30:/layout/skeleton_news_card.xml",
+        "source": "/home/gal.yaish/.gradle/daemon/8.6/com.example.skeletonapp-main-33:/layout/skeleton_news_card.xml"
+    },
+    {
+        "merged": "com.example.skeletonapp-mergeDebugResources-30:/layout/activity_main.xml",
+        "source": "com.example.skeletonapp-main-33:/layout/activity_main.xml"
+    }
+]

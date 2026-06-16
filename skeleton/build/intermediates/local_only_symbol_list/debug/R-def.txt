@@ -1,0 +1,13 @@
+R_DEF: Internal format may change without notice
+local
+attr? sl_animationStyle
+attr? sl_duration
+attr? sl_shimmerColor
+attr? sl_shimmerWidth
+attr? sl_showOnStart
+attr? sv_baseColor
+attr? sv_cornerRadius
+id pulse
+id shimmer
+styleable SkeletonLayout sl_showOnStart sl_shimmerColor sl_shimmerWidth sl_duration sl_animationStyle
+styleable SkeletonView sv_cornerRadius sv_baseColor
