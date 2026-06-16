@@ -2,8 +2,6 @@
 
 A lightweight Android library for displaying shimmer skeleton loading screens — zero dependencies, pure Canvas drawing.
 
-> Show a beautiful animated placeholder while your data loads, then reveal the real content with one line of code.
-
 ---
 
 ## Preview
